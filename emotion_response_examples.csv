@@ -1,0 +1,241 @@
+text,emotion,confidence,response,field,timestamp
+I'm getting good at databases,joy,0.9935352802276612,Here's more information to help you.,,
+I got the right answer! I'm making good progress,joy,0.9983038902282716,Here's more information to help you.,,
+This databases class is tedious,sadness,0.9889352917671204,Here's more information to help you.,,
+Can we explore algorithms further?,joy,0.850217342376709,Here's more information to help you.,,
+I can handle databases now,joy,0.9190006852149964,Here's more information to help you.,,
+I am curious abouy machine learning,confident,0.3170152306556701,"It's wonderful you're curious about machine learning! To build on your CS skills and boost your understanding, start by exploring fundamental supervised learning concepts like regression using Python libraries like scikit-learn. Try implementing a small project, such as predicting house prices, to practically apply what you learn and solidify your confidence.",Computer Science,2026-01-05T01:50:22.321978
+I am curious abouy machine learning,confident,0.3170152306556701,"It's completely normal to feel a bit curious but also unsure when first diving into a big topic like machine learning. That's a great starting point for learning!
+
+A good strategy is to begin by understanding the main types of problems machine learning can solve, like predicting future trends or classifying images. You could also pick one very simple algorithm, like linear regression, to see how it works conceptually.
+
+A helpful next step would be to watch a beginner-friendly video series on ""Introduction to Machine Learning"" to get a broad overview.",Computer Science,2026-01-05T01:51:50.188862
+Ohh god these case study is hard to read,confused,0.404211550951004,"It's totally understandable to feel overwhelmed by case studies; they can definitely be dense and hard to navigate at first.
+
+A helpful strategy is to read the study once quickly just to get the overall gist. Then, on your second read, highlight or note down only the key psychological terms, symptoms, and behaviors presented, looking for patterns.
+
+You're doing great just by recognizing what's difficult. Take a short break, then try applying this highlighting method to just one section of a case study.",Psychology,2026-01-05T01:52:44.157372
+I am struggling with this topic,bored,0.3668291568756103,"It's completely normal to feel bored or stuck sometimes when studying Computer Science. To make a topic more engaging, try to find a small, real-world problem that the concept you're learning could help solve. You've got this! Just pick one small part of the topic to review today, and then take a well-deserved break.",Computer Science,2026-01-05T12:09:03.583171
+Ohh! I am no longer interested in case study,bored,0.2551668286323547,"It's completely understandable to feel your interest dip when you're working through a lot of case studies. For your next one, try to actively imagine yourself as the psychologist involved: what questions would *you* ask, or what alternative explanations could there be for the patient's behavior? Take a quick 10-minute break, then come back and try to find just one new question the case study makes you wonder about.",Psychology,2026-01-05T12:22:50.000495
+I am struggling with machine learning,bored,0.344092458486557,"It's completely normal to feel a bit stuck or bored when grappling with a complex subject like machine learning.
+
+Try to find a small, practical coding project related to machine learning that excites you, like building a simple image classifier or a spam detector. Applying what you learn through code can make it much more engaging and concrete.
+
+Start by picking just one small concept you find interesting and try to implement it. Even tiny steps forward build confidence.",Computer Science,2026-01-05T12:24:03.303977
+"That was easy, I solved it without any help",confused,0.3981013596057892,"It sounds like you're feeling a mix of success from solving it, but also a bit confused about something. That's a common feeling, and it's great you're reflecting on it.
+
+A helpful strategy in Computer Science is to explain your solution out loud. If you can clearly teach someone else how and why it works, you've truly mastered it.
+
+For your next step, try to find a slightly more complex version of the problem you just solved. You're doing great!",Computer Science,2026-01-05T12:44:26.149926
+"That was easy, I solved it without any help",confused,0.3981013596057892,"It's great to hear you found that problem easy and solved it on your own! Sometimes even when things feel easy, there can still be a bit of confusion about what's next.
+
+One good strategy in Computer Science is to always try to explain your solution to someone else, even a rubber duck. This helps solidify your understanding and reveals any hidden assumptions.
+
+Keep building on that confidence; tackling the next challenge is a great way to deepen your skills.",Computer Science,2026-01-05T12:47:07.686717
+"That was easy, I solved it without any help",confused,0.3981013596057892,"It sounds like you had a breakthrough and are feeling good about solving it, which is a great feeling. It's okay if some confusion still lingers even after finding a solution.
+
+A helpful strategy in Computer Science is to explain your solution out loud, step-by-step, to someone else or even to yourself. This often reveals any gaps in your understanding or areas you can clarify further.
+
+Keep celebrating these moments of solving problems easily, as they truly build your confidence and problem-solving abilities.",Computer Science,2026-01-05T12:47:16.836795
+this is annoying,frustrated,0.3904913067817688,"It's totally understandable to feel frustrated when a problem feels annoying.
+For Computer Science, try to break the problem down into smaller, more manageable parts.
+You're capable of figuring this out. Take a deep breath and try to re-read just the first part of the problem.",Computer Science,2026-01-05T12:47:36.874002
+"It is so easy , amazing session",confused,0.3467821180820465,"It sounds like you're feeling a bit lost right now, which is a common experience in Computer Science. It's okay to feel that way even if something seems simple on the surface.
+
+A helpful strategy in CS is to try explaining the concept out loud to yourself or a friend. This can often highlight exactly where your understanding might be a bit fuzzy.
+
+Don't be discouraged; learning complex topics takes time. Let's try to pinpoint what specific part you're confused about so we can tackle it together.",Computer Science,2026-01-05T12:48:14.020164
+"It is so easy , amazing session",confused,0.3467821180820465,"It sounds like you're feeling a bit confused, even though your comment about the session was positive. That's perfectly normal, and we can definitely work through it.
+
+When you're confused about a Computer Science concept, try explaining it out loud to yourself or a rubber duck. This often reveals the exact part you don't understand yet.
+
+Please tell me what specific part of the ""amazing session"" or a particular problem is making you feel confused. I'm here to help clarify things for you!",Computer Science,2026-01-05T12:49:07.453669
+"It is so easy , amazing session",confused,0.3467821180820465,"It sounds like you're feeling quite confused right now, despite the problem statement. That's a very common experience when learning new things in Computer Science.
+
+When you're feeling stuck, a great strategy in CS is to simplify the problem. Try to identify the absolute core concept or the smallest piece you *do* understand.
+
+Take a deep breath, and maybe try to re-read the problem description very slowly, underlining any keywords you recognize. You've got this!",Computer Science,2026-01-05T12:50:28.339786
+"It is so easy , amazing session",confused,0.3467821180820465,"It sounds like you're feeling confused right now, which is totally okay and a big part of learning Computer Science. Even if something seemed easy before, it's normal for new questions to come up.
+
+A great strategy is to try explaining the problem or concept in your own words, as if you're teaching it to a friend. This can often highlight exactly where you're feeling stuck.
+
+Don't worry about tackling everything at once. Let's pick one small part you're confused about and try to clarify that first.",Computer Science,2026-01-05T12:50:52.223683
+"It is so easy , amazing session",confident,0.3491068482398987,"It's fantastic that you found the session so easy and amazing! That confidence is a great asset as you learn.
+
+A great tip for Computer Science is to always try to break down complex problems into smaller, manageable steps. This ""divide and conquer"" approach makes even difficult challenges seem achievable.
+
+Keep up that excellent work and positive attitude; try applying this thinking to your next challenging problem!",Computer Science,2026-01-05T12:51:59.124411
+"That was easy, I solved it without any help",confident,0.3145087957382202,"That's fantastic that you found the problem easy and solved it completely on your own! That shows real progress and understanding.
+
+A great Computer Science strategy to build on this is to explain your solution out loud, as if you're teaching it to someone else. This helps solidify your logic and identify any gaps in your understanding.
+
+For your next step, try to think about how you might make your solution even more efficient, or if there's another way to solve the same problem.",Computer Science,2026-01-05T12:52:54.670021
+"Why does this algorithm work like this? I want to know more
+",confused,0.4045434594154358,"It's completely normal to feel confused when an algorithm isn't clicking; many complex ideas take time to understand.
+
+A great strategy is to pick a tiny, simple input and manually trace the algorithm's steps one by one, watching what happens at each stage.
+
+Keep at it, and don't hesitate to draw diagrams or write down notes as you trace.",Computer Science,2026-01-05T12:53:26.492582
+"Why does this algorithm work like this? I want to know more
+",curious,0.440171480178833,"It's fantastic that you're curious about why an algorithm works; that's how you really master computer science.
+
+A great strategy is to pick a very small, simple input and manually trace through each step of the algorithm yourself. Write down how variables change at each stage to see the logic unfold.
+
+Don't worry if it takes a few tries to click; true understanding comes with practice and patience. You've got this!",Computer Science,2026-01-05T12:57:20.678613
+"I completed the task, but it didn’t feel engaging at all.",confused,0.4046055376529693,"I hear you. It's totally understandable to complete a task and not feel a sense of engagement or excitement.
+
+For future tasks, try to connect them to a bigger purpose or a problem you personally care about. Understanding the ""why"" can often make the ""how"" much more interesting.
+
+Take a moment to think about what exactly made this specific task feel unengaging. This reflection can help you discover what aspects of Computer Science truly spark your interest.",Computer Science,2026-01-05T13:03:07.959295
+"I completed the task, but it didn’t feel engaging at all.",confident,0.9663296341896056,"It's completely normal to feel a task wasn't engaging, even when you've done it well. Your confidence in completing it shows you understand the material, which is great.
+
+To make chemistry more engaging, try looking for real-world examples of the concepts you're learning, like how chemical reactions happen in cooking or cleaning. This can help you see the practical side of what you're studying.
+
+Keep up the great work, and maybe try this tip on your next topic to see if it helps make it more interesting for you.",Chemistry,2026-01-05T13:12:54.949548
+"I completed the task, but it didn’t feel engaging at all.",confident,0.9663296341896056,"AI response unavailable: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 1.871029391s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://ai.google.dev/gemini-api/docs/rate-limits""
+}
+, violations {
+}
+, retry_delay {
+  seconds: 1
+}
+]",Chemistry,2026-01-05T13:12:58.846327
+"I completed the task, but it didn’t feel engaging at all.",bored,0.987612009048462,"AI response unavailable: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 11.502178726s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://ai.google.dev/gemini-api/docs/rate-limits""
+}
+, violations {
+}
+, retry_delay {
+  seconds: 11
+}
+]",Chemistry,2026-01-05T13:14:49.162523
+"It was amazing topics but it seems uninterested
+",confident,0.4941566586494446,"AI response unavailable: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 49.99555899s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://ai.google.dev/gemini-api/docs/rate-limits""
+}
+, violations {
+}
+, retry_delay {
+  seconds: 49
+}
+]",Chemistry,2026-01-05T13:16:10.684936
+"It was amazing topics but it seems uninterested
+",bored,0.9818870425224304,"AI response unavailable: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 19.850473031s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://ai.google.dev/gemini-api/docs/rate-limits""
+}
+, violations {
+}
+, retry_delay {
+  seconds: 19
+}
+]",Chemistry,2026-01-05T13:16:40.819793
+"It was amazing topics but it seems uninterested
+",bored,0.9818870425224304,Let's make this more engaging. Here are some interactive exercises...,Chemistry,2026-01-05T13:16:58.581034
+This seems interesting but i am frustated now,bored,0.9876857995986938,"It's completely normal to feel frustrated and stuck when a problem isn't clicking immediately.
+
+A great strategy is ""rubber duck debugging"": explain your code line-by-line out loud to an inanimate object or even yourself. This often helps you spot the mistake or gain clarity.
+
+Step away from the problem for 15-20 minutes, grab a drink or stretch, and then return with a fresh perspective. You might find the solution much clearer.",Computer Science,2026-01-06T10:43:34.605841
+This seems interesting but i am frustated now,bored,0.9876857995986938,"It's completely normal to feel bored and frustrated when you're working on challenging problems, especially in computer science.
+
+A helpful strategy is to break the big problem down into the smallest possible pieces. Focus on solving just one tiny part at a time, no matter how small.
+
+Take a short break to clear your head, then come back and try to identify just one small step you *can* take right now. You've got this!",Computer Science,2026-01-06T10:45:36.410986
+This sounds interesting but i am little bit confused,confused,0.9981586933135986,"It's completely normal to feel a bit confused when learning new things in Computer Science.
+
+A great strategy is to break the problem down. Try to identify the smallest possible piece you understand or can work on.
+
+Don't get discouraged! Even making a tiny bit of progress on one small part is a win.",Computer Science,2026-01-06T10:46:57.609434
+I am curious about ML but also annoying with schedule,curious,0.9981588125228882,"It's wonderful you're curious about Machine Learning, and it's completely normal to feel a bit annoyed when your schedule gets in the way.
+
+To make progress with ML despite a busy schedule, focus on very small, practical projects. Pick one specific concept, like ""what is linear regression,"" and try to implement it using a simple library like scikit-learn, even if it's just a few lines of code.
+
+For your next step, dedicate just 15 minutes to find a free online tutorial or code along that introduces one basic ML concept you find interesting.",Computer Science,2026-01-06T10:48:30.506481
+I am too excited but i sm no longer interested,curious,0.5503912568092346,"It's completely normal to feel a mix of initial excitement and a later loss of interest, especially in demanding fields like Engineering.
+
+When you feel this way, try to connect your current task or subject to a real-world problem or application that you find meaningful; this can often reignite your passion.
+
+Take a short break to clear your mind, then consider talking to a trusted peer or a professor about what you're experiencing; they can offer perspective and support.",Engineering,2026-01-06T14:01:53.364536
+I am interested in this topics but now i little bit in these equation,curious,0.5503935813903809,"It's completely normal to feel a bit curious but also a little overwhelmed when first looking at equations. Many people feel that way!
+
+A great strategy is to break down each equation into smaller pieces. Identify what each number, letter (variable), and symbol (like + or =) means individually.
+
+For your next step, choose just one equation you're curious about and try to identify its main parts. You don't have to solve it yet!",Mathematics,2026-01-06T15:53:38.611218
+I am interested in this topics but now i little bit in these equation,curious,0.5503935813903809,"It's completely understandable to feel a bit unsure about equations sometimes, even when you're really interested in the topic. Many students feel that way as they dive deeper into mathematics.
+
+A great strategy is to always break down equations into smaller, manageable steps. Focus on doing just one operation or moving one term at a time, instead of trying to solve everything at once.
+
+For your next step, try choosing one simple equation you're currently studying. Before solving it, just identify what each number, letter, and symbol means.",Mathematics,2026-01-06T15:56:14.753067
+I am interested in this topics but now i little bit confused in these equation,confused,0.9981602430343628,"I understand it can feel a little confusing when you're looking at new equations, especially when you're interested in the topic!
+
+A helpful strategy in mathematics is to break down the problem into smaller pieces. Try to look at just one small part of the equation at a time to understand what it means.
+
+To get started, maybe try identifying what each symbol or number in the equation represents.",Mathematics,2026-01-06T15:57:30.378747
+I am interested in this case study but i annoyed with this,curious,0.5503888130187988,"It's totally understandable to feel both curious and annoyed when working through a business case study. Many students feel that mix of engagement and frustration.
+
+A good strategy is to first pinpoint the main business problem or decision the company in the case study is trying to solve. This can give you a clear focus.
+
+Take a deep breath, and try to write down just one key question you have about that central problem. This small step can often unlock new ideas.",Business,2026-01-06T16:00:21.399100
+I am confident but i want to end very quickly,confident,0.9982781410217284,"That's wonderful to hear you're feeling so confident!
+
+A quick mental check for edge cases (like empty inputs or boundaries) can prevent tiny errors and ensure a swift, correct finish.
+
+Go on and apply that confidence to finish strong!",Computer Science,2026-01-06T16:02:21.952111
+I am confident but i want to end very quickly,confident,0.9982781410217284,"That's excellent to hear you're feeling so confident and ready to finish quickly!
+
+For Computer Science problems, a great tip for speed is to quickly sketch out your main logic or algorithm before writing any code. This helps you catch potential issues early.
+
+You've got this – trust your preparation and dive in!",Computer Science,2026-01-06T16:04:18.703217
+This is so annoying but now i am confident,confident,0.9981586933135986,"That's fantastic! It sounds like you worked through some frustration to reach this high level of confidence.
+
+A specific tip for Computer Science is to always try to explain your solution out loud to yourself or a rubber duck. This process often reveals any gaps in your understanding and solidifies your knowledge.
+
+Keep that excellent problem-solving mindset going by finding a slightly more complex variation of this problem to tackle next.",Computer Science,2026-01-07T11:41:38.999841
+This is so annoying but now i am confident,confident,0.9981586933135986,"It's great to hear that you pushed through something annoying and now feel confident! That's a huge step in learning.
+
+A helpful strategy in Computer Science is to always try explaining your problem out loud to someone else, or even to an inanimate object like a rubber duck. This ""rubber duck debugging"" often helps you spot the mistake or clarify your thinking as you articulate it.
+
+Keep celebrating these moments of overcoming frustration and building your confidence – it's a key part of becoming a great computer scientist!",Computer Science,2026-01-07T11:42:55.546638
+This is so annoying but now i am confident,confident,0.9981586933135986,"That's a fantastic feeling! It shows you truly grappled with the problem and came out on top.
+
+Remember that those ""annoying"" struggles are often where the most significant learning happens in Computer Science; they build your resilience and critical thinking skills.
+
+Now that you've mastered it, consider briefly jotting down the key insight or solution path you discovered – it's a great reference for future challenges.",Computer Science,2026-01-07T11:48:51.302637
+Ohh! This seems fascinating but for now i am tired,bored,0.6554948091506958,"I totally get that feeling of being tired and finding it hard to focus on a problem. It's completely normal to feel that way sometimes!
+
+A helpful strategy in physics is to always start by drawing a simple diagram of the situation. Visualizing the problem can make it feel much less overwhelming and often helps you see the relationships more clearly.
+
+For now, don't push yourself too hard. Take a short break, maybe just 10-15 minutes, and then come back to the problem to try that diagram.",Physics,2026-01-07T11:55:12.391767
+Ohh! This seems fascinating but for now i am tired,bored,0.6554948091506958,"It's completely understandable to feel tired and a bit unmotivated when facing a new physics problem.
+
+When you're feeling this way, try breaking the problem down. Just focus on identifying the knowns and unknowns first, without worrying about the solution.
+
+Don't push yourself too hard right now. Maybe just re-read the problem statement one more time before taking a short break.",Physics,2026-01-07T12:38:25.483619
+Ohh! This seems fascinating but for now i am comfortable,confident,0.550389289855957,"That's great you're feeling comfortable with the material and see the fascination in physics problems! That positive outlook is a fantastic asset.
+
+To build on that comfort and tackle even more 'fascinating' challenges, a key strategy in physics is to always draw a diagram or sketch of the situation first. This helps you visualize the forces and motions involved before you do any calculations.
+
+When you're ready to dive into that fascinating problem, just try sketching out what you think is happening—no pressure for perfect math yet!",Physics,2026-01-07T12:39:27.218979
+Ohh! This seems fascinating but for now i am comfortable,confident,0.550389289855957,"It's wonderful you find this topic fascinating, and it's good to feel comfortable with what you know.
+
+When exploring something new in Physics, try breaking down the main concept into smaller, simpler ideas. This often makes complex topics feel much less daunting.
+
+Whenever you're curious, pick just one small aspect of this problem that caught your eye and look it up. That's a great way to gently expand your knowledge.",Physics,2026-01-07T12:46:30.191698
+Ohh! This seems fascinating but for now i am exhausted,bored,0.404593288898468,"It sounds like you're really feeling the fatigue right now, and that's perfectly okay when your brain is working hard on physics.
+
+One helpful tip for physics is to always draw a diagram of the problem. Visualizing the forces, objects, or motion often makes the abstract concepts much clearer.
+
+For now, take a well-deserved short break. Even five minutes away from the screen can help you come back feeling a little refreshed and ready to just try drawing that diagram.",Physics,2026-01-07T16:18:58.215807
